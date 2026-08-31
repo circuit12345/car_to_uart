@@ -1,0 +1,8 @@
+[submodule "c2cfirmware"]
+	path = c2cfirmware
+	url = https://gitlab.nesh.live/ivi/c2cfirmware.git
+	branch = stm_vicp
+[submodule "stm_vicp"]
+	path = stm_vicp
+	url = https://gitlab.nesh.live/ivi/c2cfirmware.git
+	branch = stm_vicp

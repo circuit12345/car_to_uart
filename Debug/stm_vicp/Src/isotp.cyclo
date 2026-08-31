@@ -1,0 +1,8 @@
+../stm_vicp/Src/isotp.c:58:25:sess_find	5
+../stm_vicp/Src/isotp.c:70:25:sess_alloc	3
+../stm_vicp/Src/isotp.c:87:13:sess_cleanup	4
+../stm_vicp/Src/isotp.c:103:16:isotp_validate_frame	16
+../stm_vicp/Src/isotp.c:181:13:isotp_reset	1
+../stm_vicp/Src/isotp.c:189:6:isotp_init	1
+../stm_vicp/Src/isotp.c:235:13:isotp_send_fc	5
+../stm_vicp/Src/isotp.c:304:6:isotp_on_can_rx	12

@@ -1,0 +1,8 @@
+../stm_vicp/Src/log.c:43:20:lvl_str	16	static
+../stm_vicp/Src/log.c:57:6:log_init	8	static
+../stm_vicp/Src/log.c:68:13:Log_Task	152	static
+../stm_vicp/Src/log.c:88:6:log_task_start	16	static
+../stm_vicp/Src/log.c:102:6:log_enable	16	static
+../stm_vicp/Src/log.c:107:6:log_set_level	16	static
+../stm_vicp/Src/log.c:114:6:log_printf	164	static
+../stm_vicp/Src/log.c:163:6:log_dump	176	static

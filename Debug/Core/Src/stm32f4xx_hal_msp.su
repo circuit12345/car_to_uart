@@ -1,0 +1,16 @@
+../Core/Src/stm32f4xx_hal_msp.c:68:6:HAL_MspInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:92:6:HAL_CAN_MspInit	48	static
+../Core/Src/stm32f4xx_hal_msp.c:133:6:HAL_CAN_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:165:6:HAL_I2C_MspInit	64	static
+../Core/Src/stm32f4xx_hal_msp.c:257:6:HAL_I2C_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:328:6:HAL_RTC_MspInit	32	static
+../Core/Src/stm32f4xx_hal_msp.c:360:6:HAL_RTC_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:382:6:HAL_SPI_MspInit	48	static
+../Core/Src/stm32f4xx_hal_msp.c:419:6:HAL_SPI_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:449:6:HAL_TIM_Base_MspInit	24	static
+../Core/Src/stm32f4xx_hal_msp.c:474:6:HAL_TIM_PWM_MspInit	24	static
+../Core/Src/stm32f4xx_hal_msp.c:490:6:HAL_TIM_MspPostInit	40	static
+../Core/Src/stm32f4xx_hal_msp.c:522:6:HAL_TIM_Base_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:547:6:HAL_TIM_PWM_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:569:6:HAL_UART_MspInit	64	static
+../Core/Src/stm32f4xx_hal_msp.c:696:6:HAL_UART_MspDeInit	16	static
