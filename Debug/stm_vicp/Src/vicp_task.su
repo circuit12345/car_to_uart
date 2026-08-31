@@ -1,0 +1,2 @@
+../stm_vicp/Src/vicp_task.c:21:6:VICP_Task	840	static
+../stm_vicp/Src/vicp_task.c:118:6:Transport_TX_Task	280	static

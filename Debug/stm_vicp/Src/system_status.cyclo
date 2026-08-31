@@ -1,0 +1,11 @@
+../stm_vicp/Src/system_status.c:38:16:SystemStatus_ReadIgnitionState	1
+../stm_vicp/Src/system_status.c:44:13:SystemPower_RefreshIgnitionTimer	4
+../stm_vicp/Src/system_status.c:63:14:Get_Battery_Voltage	1
+../stm_vicp/Src/system_status.c:90:13:SystemStatus_SendNow	4
+../stm_vicp/Src/system_status.c:155:13:SystemStatus_TimerCb	1
+../stm_vicp/Src/system_status.c:160:13:SystemPower_EnterLowPower	5
+../stm_vicp/Src/system_status.c:208:6:SystemStatus_Init	4
+../stm_vicp/Src/system_status.c:238:6:SystemStatus_Enable	1
+../stm_vicp/Src/system_status.c:242:6:SystemStatus_SetInterval	3
+../stm_vicp/Src/system_status.c:257:6:Lowpower_SetInterval	3
+../stm_vicp/Src/system_status.c:273:6:HAL_GPIO_EXTI_Callback	5

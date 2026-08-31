@@ -1,0 +1,4 @@
+../stm_vicp/Src/gpio.c:16:6:Enqueue_UserDefined_CanFrames	3
+../stm_vicp/Src/gpio.c:51:6:UserGpioCan_Task	1
+../stm_vicp/Src/gpio.c:67:6:gpio_task	2
+../stm_vicp/Src/gpio.c:86:6:gpio_task_stop	2

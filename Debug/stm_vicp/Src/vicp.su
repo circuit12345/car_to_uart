@@ -1,0 +1,4 @@
+../stm_vicp/Src/vicp.c:20:6:vicp_parse_frame	32	static
+../stm_vicp/Src/vicp.c:62:9:vicp_build_frame	32	static
+../stm_vicp/Src/vicp.c:87:6:vicp_send_frame	24	static
+../stm_vicp/Src/vicp.c:96:6:vicp_handle_request	552	static

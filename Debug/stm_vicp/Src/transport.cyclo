@@ -1,0 +1,6 @@
+../stm_vicp/Src/transport.c:33:6:transport_uart_rx_start	2
+../stm_vicp/Src/transport.c:45:6:transport_init	2
+../stm_vicp/Src/transport.c:68:6:transport_send	5
+../stm_vicp/Src/transport.c:101:6:HAL_UART_TxCpltCallback	3
+../stm_vicp/Src/transport.c:120:6:HAL_UART_RxCpltCallback	5
+../stm_vicp/Src/transport.c:143:6:HAL_UART_ErrorCallback	2

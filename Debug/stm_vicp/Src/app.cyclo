@@ -1,0 +1,3 @@
+../stm_vicp/Src/app.c:21:13:can_filter_configure	1
+../stm_vicp/Src/app.c:34:6:c2c_handle	24
+../stm_vicp/Src/app.c:181:6:app_init	4
